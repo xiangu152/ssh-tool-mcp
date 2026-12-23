@@ -1,0 +1,19 @@
+{
+  "name": "ssh-tool-mcp",
+  "version": "2.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test --test-timeout=30000 *.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "@napi-rs/keyring": "2.1.2",
+    "ajv": "8.20.0",
+    "ssh2": "1.17.0"
+  }
+}
